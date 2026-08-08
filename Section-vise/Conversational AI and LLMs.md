@@ -1,7 +1,5 @@
 # Conversational AI and LLMs
 
-[old](old%203ad2232e073d80e59ff4f6da201d3813.md)
-
 #### Research Areas
 
 - Foundation models
